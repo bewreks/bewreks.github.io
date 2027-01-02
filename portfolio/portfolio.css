@@ -50,7 +50,7 @@ p + p { margin-block-start: .5rem; }
 .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); padding: 0; margin: 0; gap: .55rem; list-style: none; }
 .games a { display: flex; align-items: center; gap: .65rem; min-block-size: 3.65rem; padding: .4rem; background: var(--panel-alt); border-radius: .55rem; font-weight: 600; }
 .games img { inline-size: 2.65rem; block-size: 2.65rem; border-radius: .55rem; flex: 0 0 auto; }
-.quarnum-art img { inline-size: 100%; max-inline-size: 25rem; block-size: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: .75rem; }
+.quarnum-art img { inline-size: 100%; max-inline-size: 25rem; block-size: auto; aspect-ratio: 1; object-fit: contain; border-radius: .75rem; }
 .other-projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-block-start: 1rem; }
 .project h3 { font-size: clamp(1.65rem, 1.35rem + 1.45vw, 2.4rem); }
 footer { margin-block-start: 2rem; padding-block: 1.25rem 2rem; color: var(--muted); border-block-start: 1px solid var(--line); }
